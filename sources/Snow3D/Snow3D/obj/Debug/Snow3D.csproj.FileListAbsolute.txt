@@ -1,0 +1,11 @@
+C:\Users\Owner\Documents\SharpDevelop Projects\Snow3D\Snow3D\obj\Debug\Snow3D.csprojResolveAssemblyReference.cache
+C:\Users\Owner\Documents\SharpDevelop Projects\Snow3D\Snow3D\obj\Debug\Window1.baml
+C:\Users\Owner\Documents\SharpDevelop Projects\Snow3D\Snow3D\obj\Debug\Window1.g.cs
+C:\Users\Owner\Documents\SharpDevelop Projects\Snow3D\Snow3D\obj\Debug\App.g.cs
+C:\Users\Owner\Documents\SharpDevelop Projects\Snow3D\Snow3D\obj\Debug\Snow3D_MarkupCompile.cache
+C:\Users\Owner\Documents\SharpDevelop Projects\Snow3D\Snow3D\obj\Debug\Snow3D.g.resources
+C:\Users\Owner\Documents\SharpDevelop Projects\Snow3D\Snow3D\bin\Debug\Snow3D.exe.config
+C:\Users\Owner\Documents\SharpDevelop Projects\Snow3D\Snow3D\bin\Debug\Snow3D.exe
+C:\Users\Owner\Documents\SharpDevelop Projects\Snow3D\Snow3D\bin\Debug\Snow3D.pdb
+C:\Users\Owner\Documents\SharpDevelop Projects\Snow3D\Snow3D\obj\Debug\Snow3D.exe
+C:\Users\Owner\Documents\SharpDevelop Projects\Snow3D\Snow3D\obj\Debug\Snow3D.pdb
